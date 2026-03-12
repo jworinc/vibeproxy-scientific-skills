@@ -36,3 +36,11 @@ experiments/
 next-pi/
 skills/
 vendor/
+
+# Memory/tmp artifacts
+memory/20*.md
+memory/bookmarks/companies/
+memory/bookmarks/raw/
+memory/bookmarks/x-threads/
+memory/digests/
+tmp/
