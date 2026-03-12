@@ -44,3 +44,8 @@ memory/bookmarks/raw/
 memory/bookmarks/x-threads/
 memory/digests/
 tmp/
+
+# Local tools not part of repo
+tools/clawboardd/
+tools/last30days-daily/
+tools/magic-screenshot/
